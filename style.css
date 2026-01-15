@@ -1,0 +1,33 @@
+body {
+  margin:0;
+  overflow:hidden;
+  background:black;
+  color:red;
+  font-family:monospace;
+}
+
+#game { display:block; }
+
+#hud {
+  position:fixed;
+  top:10px;
+  left:10px;
+  font-size:18px;
+}
+
+#controls {
+  position:fixed;
+  bottom:10px;
+  left:10px;
+}
+
+#controls button {
+  font-size:28px;
+  margin:5px;
+  width:60px;
+  height:60px;
+  border-radius:10px;
+  background: rgba(255,255,255,0.1);
+  color:white;
+  border:1px solid white;
+}
